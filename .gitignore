@@ -1,0 +1,10 @@
+*.db
+*.sqlite
+*.sqlite3
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+student_photos/
+students.csv
